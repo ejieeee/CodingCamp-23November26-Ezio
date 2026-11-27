@@ -3,20 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Expense & Budget Visualizer</title>
+    <title>Expense Tracker</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <div class="container">
-        <!-- Header Section -->
+        <!-- Header -->
         <header>
-            <h1>💰 Expense & Budget Visualizer</h1>
+            <h1>Expense Tracker</h1>
             <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
-                <span class="theme-icon">🌙</span>
+                <span class="theme-icon">◐</span>
             </button>
         </header>
 
-        <!-- Total Balance Section -->
+        <!-- Total Balance -->
         <section class="balance-section">
             <div class="balance-card">
                 <p class="balance-label">Total Pengeluaran</p>
@@ -24,13 +24,13 @@
             </div>
         </section>
 
-        <!-- Input Form Section -->
+        <!-- Input Form -->
         <section class="form-section">
-            <h3>Tambah Transaksi Baru</h3>
+            <h3>Tambah Transaksi</h3>
             <form id="transactionForm">
                 <div class="form-group">
                     <label for="itemName">Nama Item</label>
-                    <input type="text" id="itemName" placeholder="Contoh: Makan Siang" required>
+                    <input type="text" id="itemName" placeholder="Makan siang" required>
                 </div>
                 
                 <div class="form-row">
@@ -50,16 +50,16 @@
                 </div>
 
                 <div class="form-actions">
-                    <button type="submit" class="btn btn-primary">Tambah Transaksi</button>
-                    <button type="button" id="addCategoryBtn" class="btn btn-secondary">+ Kategori Baru</button>
+                    <button type="submit" class="btn btn-primary">Tambah</button>
+                    <button type="button" id="addCategoryBtn" class="btn btn-secondary">Kategori Baru</button>
                 </div>
             </form>
 
-            <!-- Add Category Modal (Hidden by default) -->
+            <!-- Add Category Modal -->
             <div id="categoryModal" class="modal">
                 <div class="modal-content">
                     <h4>Tambah Kategori Baru</h4>
-                    <input type="text" id="newCategoryInput" placeholder="Nama kategori baru">
+                    <input type="text" id="newCategoryInput" placeholder="Nama kategori">
                     <div class="modal-actions">
                         <button id="saveCategoryBtn" class="btn btn-primary">Simpan</button>
                         <button id="cancelCategoryBtn" class="btn btn-secondary">Batal</button>
@@ -74,33 +74,33 @@
             </div>
         </section>
 
-        <!-- Chart and Transactions Container -->
+        <!-- Chart and Transactions -->
         <div class="main-content">
-            <!-- Chart Section -->
+            <!-- Chart -->
             <section class="chart-section">
-                <h3>Distribusi Pengeluaran</h3>
+                <h3>Distribusi</h3>
                 <div class="chart-container">
                     <canvas id="expenseChart"></canvas>
                 </div>
             </section>
 
-            <!-- Transaction List Section -->
+            <!-- Transaction List -->
             <section class="transactions-section">
                 <div class="transactions-header">
-                    <h3>Daftar Transaksi</h3>
+                    <h3>Transaksi</h3>
                     <div class="sort-controls">
-                        <label for="sortBy">Urutkan:</label>
+                        <label for="sortBy">Urut</label>
                         <select id="sortBy">
-                            <option value="default">Default</option>
-                            <option value="amount-desc">Jumlah (Tertinggi)</option>
-                            <option value="amount-asc">Jumlah (Terendah)</option>
+                            <option value="default">Terbaru</option>
+                            <option value="amount-desc">Tertinggi</option>
+                            <option value="amount-asc">Terendah</option>
                             <option value="category">Kategori</option>
                         </select>
                     </div>
                 </div>
                 
                 <div id="transactionList" class="transaction-list">
-                    <p class="empty-state">Belum ada transaksi. Tambahkan transaksi pertama Anda!</p>
+                    <p class="empty-state">Belum ada transaksi</p>
                 </div>
             </section>
         </div>

@@ -159,7 +159,7 @@ function toggleTheme() {
  */
 function updateThemeIcon(theme) {
     const icon = document.querySelector('.theme-icon');
-    icon.textContent = theme === 'dark' ? '☀️' : '🌙';
+    icon.textContent = '◐';
 }
 
 // ============================
